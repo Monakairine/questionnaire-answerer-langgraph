@@ -1,0 +1,6 @@
+{
+  "node_version": "24",
+  "graphs": {
+    "question": "./src/studio.ts:graph"
+  }
+}

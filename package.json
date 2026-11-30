@@ -1,0 +1,50 @@
+{
+  "name": "questionnaire-answerer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Fill security and vendor questionnaires from company documents, with citations and review flags.",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "answer": "node src/main.ts answer",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "check": "npm run lint && npm run format:check && npm run typecheck && npm test",
+    "eval": "node evals/run-eval.ts",
+    "studio": "langgraphjs dev --no-browser"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Monakairine/questionnaire-answerer-langgraph.git"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.8.0",
+    "@huggingface/transformers": "4.3.2",
+    "@langchain/classic": "1.0.57",
+    "@langchain/community": "1.1.29",
+    "@langchain/core": "^1.4.1",
+    "@langchain/langgraph": "^1.7.4",
+    "dotenv": "^18.0.10",
+    "exceljs": "^4.4.0",
+    "jszip": "^3.10.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@hono/node-server": "1.19.19",
+    "@langchain/langgraph-cli": "1.5.7",
+    "@types/node": "^26.6.6",
+    "eslint": "^10.14.0",
+    "eslint-config-prettier": "^10.1.8",
+    "prettier": "^3.10.1",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.72.2",
+    "vite": "8.3.8",
+    "vitest": "^5.1.0"
+  }
+}

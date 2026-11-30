@@ -1,0 +1,12 @@
+# Supplied challenge material: never reformat.
+knowledgebase/
+references/
+README.md
+# Hand-written docs: Markdown tables stay unpadded for readable diffs.
+*.md
+*.xlsx
+# Generated or local.
+output/
+coverage/
+dist/
+package-lock.json

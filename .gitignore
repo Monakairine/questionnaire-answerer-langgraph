@@ -1,0 +1,14 @@
+.DS_Store
+~$*
+.env
+node_modules/
+*.excalidraw
+dist/
+coverage/
+*.tsbuildinfo
+.eslintcache
+output/
+references/
+
+# LangGraph API
+.langgraph_api
